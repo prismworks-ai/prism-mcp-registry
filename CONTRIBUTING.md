@@ -4,7 +4,7 @@
 
 1. **Fork the Repository**
    ```bash
-   gh repo fork prismworks-ai/mcp-plugins-registry
+   gh repo fork prismworks-ai/prism-mcp-registry
    ```
 
 2. **Add Your Plugin Entry**
