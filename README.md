@@ -1,34 +1,7 @@
-# MCP Rust Plugin Registry
+# prism-mcp-registry
 
-Official plugin catalog and directory for discovering MCP plugins.
+The current `registry.json` is a version 1.0 manifest with an empty `plugins` list and `total_plugins: 0`. This is not an operating marketplace or a trusted software execution service.
 
-## Registry Structure
+Use it only when real supported artifacts need a curated index: pin artifact digest, version, license, maintainer and compatibility evidence. Registry inclusion must not grant runtime authority or bypass local installation policy. Keep the existing empty manifest until entries pass release checks.
 
-```json
-{
-  "plugins": [
-    {
-      "name": "plugin-name",
-      "version": "0.1.0",
-      "description": "Plugin description",
-      "repository": "https://github.com/...",
-      "tags": ["category", "type"]
-    }
-  ]
-}
-```
-
-## Submitting a Plugin
-
-1. Create your plugin following MCP standards
-2. Submit a PR to add your plugin to `registry.json`
-3. Include tests and documentation
-
-## Repository
-
-- [GitHub](https://github.com/prismworks-ai/prism-mcp-registry)
-- [Browse Plugins](https://github.com/prismworks-ai/prism-mcp-plugins)
-
-## License
-
-MIT License
+See [product strategy](docs/product-strategy.md) and [implementation plan](docs/implementation-plan.md). Existing licensing and contribution terms remain in force.
